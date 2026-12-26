@@ -27,6 +27,7 @@ end
 | `end` | Leaves configuration mode |
 
 ### Network Topology
+
 ![Network Topology](<screenshots/topology.png>)
 
 ### Commands configured on Router 1
@@ -35,9 +36,8 @@ end
 
 ### Commands configured on Router 2
 
-screenshots/Screenshot From 2026-12-26 19-24-09.png
 ![Router 2 commands](<screenshots/Screenshot From 2026-12-26 19-24-09.png>)
 
 ### Packets moving from one network to another
 
-
+[Watch the screen recording](<Screencast From 2026-12-26 19-22-02.webm>)
