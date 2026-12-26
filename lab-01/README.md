@@ -26,15 +26,17 @@ end
 | `network` | Adds a directly connected network (repeat for each one) |
 | `end` | Leaves configuration mode |
 
-## Proof
+### Network Topology
+![Network Topology](<screenshots/topology.png>)
 
 ### Commands configured on Router 1
 
-screenshots/Screenshot From 2026-12-26 19-23-44.png
+![Router 1 commands](<screenshots/Screenshot From 2026-12-26 19-23-44.png>)
 
 ### Commands configured on Router 2
 
 screenshots/Screenshot From 2026-12-26 19-24-09.png
+![Router 2 commands](<screenshots/Screenshot From 2026-12-26 19-24-09.png>)
 
 ### Packets moving from one network to another
 
