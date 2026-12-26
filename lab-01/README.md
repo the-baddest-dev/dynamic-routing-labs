@@ -30,12 +30,12 @@ end
 
 ### Commands configured on Router 1
 
-_[Upload Router 1 screenshot here]_
+screenshots/Screenshot From 2026-12-26 19-23-44.png
 
 ### Commands configured on Router 2
 
-_[Upload Router 2 screenshot here]_
+screenshots/Screenshot From 2026-12-26 19-24-09.png
 
 ### Packets moving from one network to another
 
-_[Upload screen recording here]_
+
